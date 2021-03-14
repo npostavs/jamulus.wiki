@@ -1,3 +1,22 @@
 ### Realtek High Definition Audio
+
+Note that the "Stereo input" is really a virtual microphone that corresponds to the sound being played into the speakers/headphones, it must be turned off in ASIO4All.
+
 ![ASIO4All configured for Realtek HD](https://github.com/npostavs/jamulus/releases/download/r3_6_2/asio4all-realtek.png)
-- Note that the "Stereo input" is really a virtual microphone that corresponds to the sound being played into the speakers/headphones, it must be turned off in ASIO4All.
+
+### Realtek High Definition Audio with SPDIF subdevices
+
+Similar to the previous, but there are more subdevices (corresponding to different types of physical audio jacks).
+
+![ASIO4All configured for Realtek HD with 5 subdevices](https://github.com/npostavs/jamulus/releases/download/r3_6_2/realtek-spdif.jpg)
+
+### Intel SST with Realtek(R) Audio
+
+The Realtek device again has a "Stereo input" virtual microphone.  We need two screenshots to see all of the active devices expanded.
+
+![ASIO4All configured for Intel SST & Realtek devices](https://github.com/npostavs/jamulus/releases/download/r3_6_2/intel-sst+realtek.png)
+
+### High Definition Audio device
+This one is simple, since there's only choice for each of input and output.
+
+![ASIO4All configured for HD Audio device](https://github.com/npostavs/jamulus/releases/download/r3_6_2/hidef-audio.png)
