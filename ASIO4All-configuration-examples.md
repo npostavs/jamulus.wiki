@@ -17,6 +17,6 @@ The Realtek device again has a "Stereo input" virtual microphone.  We need two s
 ![ASIO4All configured for Intel SST & Realtek devices](https://github.com/npostavs/jamulus/releases/download/r3_6_2/intel-sst+realtek.png)
 
 ### High Definition Audio device
-This one is simple, since there's only choice for each of input and output.
+This one is simple, since there's only one choice for each of input and output.
 
 ![ASIO4All configured for HD Audio device](https://github.com/npostavs/jamulus/releases/download/r3_6_2/hidef-audio.png)
